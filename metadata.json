@@ -1,0 +1,6 @@
+{
+  "name": "Alam Telecom & General Store",
+  "description": "Multi-store local business in Chirki, Giridih, Jharkhand featuring a Mobile & Telecom Store, Mobile Accessories & Repair Shop, and General Store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
